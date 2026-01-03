@@ -1,0 +1,266 @@
+==== EVENT LOG START ====
+ENTER main (caller = <root>)
+ENTER load_transactions (caller = main)
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+ENTER parse_transaction (caller = load_transactions)
+EXIT  parse_transaction
+ENTER validate_transaction (caller = load_transactions)
+ENTER is_account_id_valid (caller = validate_transaction)
+EXIT  is_account_id_valid
+ENTER is_type_valid (caller = validate_transaction)
+EXIT  is_type_valid
+ENTER is_amount_valid (caller = validate_transaction)
+EXIT  is_amount_valid
+EXIT  validate_transaction
+ENTER is_suspicious (caller = load_transactions)
+EXIT  is_suspicious
+EXIT  load_transactions
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER find_or_create_account (caller = main)
+EXIT  find_or_create_account
+ENTER apply_transaction (caller = main)
+EXIT  apply_transaction
+ENTER write_report (caller = main)
+ENTER compute_stats (caller = write_report)
+EXIT  compute_stats
+ENTER total_balance (caller = write_report)
+EXIT  total_balance
+EXIT  write_report
+EXIT  main
+==== EVENT LOG END ====

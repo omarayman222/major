@@ -1,0 +1,14 @@
+==== PATH PROFILES ====
+main : 1
+main->load_transactions : 1
+main->load_transactions->parse_transaction : 17
+main->load_transactions->validate_transaction : 17
+main->load_transactions->validate_transaction->is_account_id_valid : 17
+main->load_transactions->validate_transaction->is_type_valid : 17
+main->load_transactions->validate_transaction->is_amount_valid : 17
+main->load_transactions->is_suspicious : 14
+main->find_or_create_account : 14
+main->apply_transaction : 14
+main->write_report : 1
+main->write_report->compute_stats : 1
+main->write_report->total_balance : 1
